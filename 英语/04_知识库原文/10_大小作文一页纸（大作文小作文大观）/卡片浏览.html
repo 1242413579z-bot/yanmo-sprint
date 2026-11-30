@@ -1,0 +1,45 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>10_大小作文一页纸（大作文小作文大观）</title>
+<style>
+:root{--bg:#0e1116;--panel:#151a21;--line:#232b35;--tx:#e8eef4;--dim:#8e9dab;--acc:#7cc4ff}
+*{box-sizing:border-box}html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--tx);font:14px/1.55 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif;display:flex}
+#side{width:300px;min-width:300px;height:100vh;overflow:auto;border-right:1px solid var(--line);background:var(--panel)}
+#side h1{font-size:14px;margin:0;padding:16px 16px 10px;color:#cfdae6;font-weight:600;position:sticky;top:0;background:var(--panel);border-bottom:1px solid var(--line)}
+#side .top{padding:8px 14px;border-bottom:1px solid var(--line);font-size:12.5px}
+#side .top a{color:var(--acc);text-decoration:none}
+.doc{padding:9px 14px;border-bottom:1px solid rgba(255,255,255,.04);cursor:pointer;font-size:12.8px}
+.doc:hover{background:rgba(124,196,255,.07)}
+.doc.on{background:rgba(124,196,255,.13);box-shadow:inset 3px 0 0 var(--acc)}
+.doc b{display:block;font-weight:500;color:#dfe8f1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.doc i{color:var(--dim);font-style:normal;font-size:11.5px}
+#main{flex:1;height:100vh;overflow:auto;padding:20px 24px 80px}
+#hd{position:sticky;top:0;background:var(--bg);margin:-20px -24px 12px;padding:18px 24px 12px;border-bottom:1px solid var(--line);z-index:2}
+#hd h2{margin:0 0 4px;font-size:16px}
+#hd .m{color:var(--dim);font-size:12.5px}
+#grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+figure{margin:0;background:#fff;border-radius:10px;overflow:hidden;cursor:zoom-in;border:1px solid var(--line)}
+figure img{display:block;width:100%;height:auto;background:#fff}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.92);display:none;place-items:center;z-index:99;padding:24px}
+#lb.on{display:grid}
+#lb img{max-width:100%;max-height:92vh;background:#fff;border-radius:8px}
+#lb .x{position:fixed;top:14px;right:20px;font-size:28px;color:#fff;cursor:pointer}
+</style></head><body>
+<div id="side"><h1>10_大小作文一页纸（大作文小作文大观）</h1>
+
+<div id="list"></div></div>
+<div id="main"><div id="hd"><h2>—</h2><div class="m">点左侧选择；点卡片放大</div></div><div id="grid"></div></div>
+<div id="lb"><span class="x">×</span><img id="lbi" alt=""></div>
+<script>
+const DOCS=[{"t": "大作文一页纸（含有全部思路详解的完整版大观）", "d": "**by Camellia, 南萧极简考研团队（南萧时刻自信冷静）**", "i": ["23620dc03fd3.png", "f003bcc5cc03.png", "6a181dd4cc5a.png", "46ee3ce1660e.png", "50f42d8678cc.png", "a827894a1828.png", "ec71539c728c.png", "59b35d602a3b.png", "270e43b7a331.png", "ecb6e1bb97f1.png", "b436d802db0c.png", "75302258b067.png", "314b6516232e.png", "ece924693211.png", "d53311dbda58.png", "7f51ba23b72b.png", "7c5117b6f8af.png", "4680c1da5ffe.png", "9fc78bb12090.png", "d379d03c35a1.png", "f8ce295aeb42.png", "98b2b62648d0.png", "0524707e55ca.png", "24a74322d6e0.png", "d2724b5f512e.png", "83c6d622822f.png", "7d55822d66f8.png", "eba0876e4e38.png", "aa1ea0b26f6e.png", "be7c7bbd25db.png", "3f3414f0c891.png", "ff716028da2a.png", "be0a64be85e2.png", "dfafcf860a96.png", "2cd1be69b734.png", "6913a7026d76.png", "4847df48d712.png", "1fad06fdc078.png", "dd7329ac0331.png", "f20684b673bc.png", "948c0403647f.png", "4d2d2d5af8fb.png", "6d134ed0847d.png"], "n": 43}, {"t": "大作文一页纸（纯模版版本）", "d": "**by Camellia, 南萧极简考研团队（南萧时刻自信冷静）**", "i": [], "n": 0}, {"t": "大作文一页纸（纯模版使用说明）", "d": "**by Camellia, 南萧极简考研团队（南萧时刻自信冷静）**", "i": ["4847df48d712.png", "1fad06fdc078.png", "dd7329ac0331.png", "f20684b673bc.png", "948c0403647f.png", "4d2d2d5af8fb.png", "d6fef26353bc.png", "60d98494c7ec.png", "ccbe93064d31.png", "2a3e237b213c.png", "d1551517732c.png", "a482e7f8672d.png", "3ad34df839ee.png", "af13c68feee0.png", "bbd246c44806.png", "2d1a909ce179.png", "3cac2e1cf999.png", "ddc6873b396c.png", "1a1bc9b11b1e.png", "bd3556cd1687.png", "73fbb087c234.png", "badad4d6542d.png", "75116e310242.png", "d27e9d91eee1.png", "019f43e38090.png", "a51041ab7709.png", "5928969006d0.png", "60c4d63c99ba.png", "dd3185b28ef9.png", "5b7d49198688.png", "0dd60c3b7ca2.png", "a33e0e4884cd.png", "1d26af04906d.png"], "n": 33}, {"t": "历年英一英二真题套写文件（2020-2026）", "d": "## 满分版本", "i": [], "n": 0}, {"t": "完整语料库（7个社会主义核心价值观）", "d": "# 27届大作文｜完整语料库（七类核心价值观）", "i": [], "n": 0}, {"t": "政治化主题词押题（选看）", "d": "原文见：[https://www.mfa.gov.cn/web/ziliao_674904/zt_674979/dnzt", "i": [], "n": 0}, {"t": "26考研实战效果节选（去年出分后搜集的数百个截图里的前几十个，绝对真实可信）", "d": "", "i": ["e0e752feb2a0.jpeg", "22d2836e6461.jpeg", "a5767c96337a.jpeg", "ab0f55a11fee.jpeg", "eccabb1c98a9.jpeg", "4ae201b88673.jpeg", "aa9b850d6d6d.jpeg", "48bc9db278d2.jpeg", "3fad55d3b360.jpeg", "b7685442bf44.jpeg", "19871a9522f4.jpeg", "2023df4ec23c.jpeg", "ef0adbc68d85.jpeg", "75697caf4f7c.jpeg", "eebb27de7884.jpeg", "694d0aba19bd.jpeg", "d2872aa83426.jpeg", "742320d84c10.jpeg", "b97c95cd5c5b.jpeg", "914a39981343.jpeg", "532e6e4f4436.jpeg", "869f6dc4f13f.jpeg", "759a2cfca298.jpeg", "f9795d89a922.jpeg", "85f1a4d3e3b2.png", "73ab66b5c019.jpeg", "be5c8cb34bfb.jpeg"], "n": 27}, {"t": "小作文一页纸（含有全部思路详解的完整版大观）", "d": "**                                                          ", "i": ["3e5dc4ad30e6.png", "b3e09c43dbcc.png", "c1f0d46076dd.png", "868c41828dea.png", "019d49157f17.png", "1c3faffcf15c.png", "6053d14fe619.png", "ae2486c0ba3a.png", "98d4f900a7e9.png", "98bf265c285e.png", "74b4e5222dbc.png", "7c9384df5e56.png", "e5135db8cca5.png"], "n": 13}, {"t": "小作文一页纸（无详细思路的纯净版）", "d": "**                                                          ", "i": [], "n": 0}, {"t": "英一真题套写（10-26）", "d": "[英一_2026_小作文_速通版.html](attachments/英一_2026_小作文_速通版.html)", "i": [], "n": 0}, {"t": "英二真题套写（10-26）", "d": "> ⚠️ 这一篇在语雀原站上就是**空文档**（正文只有一个空行，评论区有人问「请问文件在哪里可以看到」）。", "i": [], "n": 0}];const list=document.getElementById('list');const grid=document.getElementById('grid');
+const h2=document.querySelector('#hd h2');const mEl=document.querySelector('#hd .m');
+function render(idx){const d=DOCS[idx];h2.textContent=d.t;mEl.textContent=(d.d?d.d+' · ':'')+d.n+' 张卡片';
+ grid.innerHTML=d.i.map(f=>'<figure><img loading="lazy" src="images/'+f+'" alt=""></figure>').join('');
+ [...list.children].forEach((e,i)=>e.classList.toggle('on',i===idx));document.getElementById('main').scrollTop=0;}
+DOCS.forEach((d,i)=>{const el=document.createElement('div');el.className='doc';
+ el.innerHTML='<b>'+d.t+'</b><i>'+d.n+' 张</i>';el.onclick=()=>render(i);list.appendChild(el);});
+document.body.addEventListener('click',e=>{const f=e.target.closest('figure');if(f){document.getElementById('lbi').src=f.querySelector('img').src;document.getElementById('lb').classList.add('on');}});
+document.getElementById('lb').onclick=()=>document.getElementById('lb').classList.remove('on');
+document.addEventListener('keydown',e=>{if(e.key==='Escape')document.getElementById('lb').classList.remove('on');});
+render(0);
+</script></body></html>
