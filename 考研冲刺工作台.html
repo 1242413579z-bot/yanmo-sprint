@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#FAFAFA" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#09090B" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="研墨冲刺">
+  <title>研墨 · 考研冲刺工作台</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="workbench/assets/icon-192.png">
+  <link rel="apple-touch-icon" href="workbench/assets/icon-192.png">
+  <link rel="stylesheet" href="workbench/css/app.css">
+</head>
+<body>
+  <div class="app-shell rail-collapsed">
+    <!-- 可收起目录侧栏（默认收起，Ctrl+B 切换） -->
+    <aside class="rail" id="rail">
+      <div class="brand-box">
+        <div class="brand-left">
+          <img class="brand-seal" src="workbench/assets/seal-emblem.jpg" alt="研墨">
+          <div>
+            <div class="brand-title">研墨工作台</div>
+            <div class="brand-sub">南师 610 + 802</div>
+          </div>
+        </div>
+        <span class="countdown-pill" id="countdown-pill">--天</span>
+      </div>
+
+      <div class="focus-timer-card">
+        <div class="timer-row">
+          <span class="timer-clock" id="timer-clock">25:00</span>
+          <div class="timer-btns">
+            <button class="btn btn-xs btn-primary" id="timer-toggle">开始</button>
+            <button class="btn btn-xs" id="timer-reset">重置</button>
+          </div>
+        </div>
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:6px">
+          <button class="btn btn-xs" id="timer-mode">25m 番茄钟</button>
+          <span style="font-size:11px;color:var(--muted)" id="timer-label">专注计时</span>
+        </div>
+      </div>
+
+      <nav class="rail-nav">
+        <div class="nav-section"><span class="nav-dot" style="background:var(--accent)"></span>索引</div>
+        <button class="nav-btn active" data-route="desk" data-subj="desk">
+          <span>
+            <svg class="nav-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 7.5L8 2l6 5.5v6.5H10V9.5H6V14H2V7.5z"/></svg>
+            工作台总览
+          </span>
+        </button>
+
+        <div class="nav-section"><span class="nav-dot" style="background:var(--en)"></span>英语一</div>
+        <button class="nav-btn" data-route="en-reading" data-subj="en">
+          <span>
+            <svg class="nav-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 3.5h5v9H2zM9 3.5h5v9H9z"/></svg>
+            阅读真题 (2010–25)
+          </span>
+        </button>
+        <button class="nav-btn" data-route="en-vocab" data-subj="en">
+          <span>
+            <svg class="nav-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2.5" y="2.5" width="11" height="11" rx="1.5"/><path d="M5.5 6.5h5M5.5 9.5h3.5"/></svg>
+            单词速刷与词卡
+          </span>
+        </button>
+        <button class="nav-btn" data-route="en-essay" data-subj="en">
+          <span>
+            <svg class="nav-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2.5 3h11v10h-11zM5 6.5h6M5 9.5h4"/></svg>
+            大小作文套写
+          </span>
+        </button>
+
+        <div class="nav-section"><span class="nav-dot" style="background:var(--pro)"></span>专业课 610 + 802</div>
+        <button class="nav-btn" data-route="pro-recite" data-subj="pro">
+          <span>
+            <svg class="nav-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 2.5h10v11H3zM5.5 6h5M5.5 9h5M5.5 11.5h3"/></svg>
+            笃学三科默写
+          </span>
+        </button>
+        <button class="nav-btn" data-route="pro-exams" data-subj="pro">
+          <span>
+            <svg class="nav-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 2h6l3 3v9H4V2zM10 2v3h3"/></svg>
+            南师真题串联
+          </span>
+        </button>
+
+        <div class="nav-section"><span class="nav-dot" style="background:var(--pol)"></span>政治一页纸</div>
+        <button class="nav-btn" data-route="pol-practice" data-subj="pol">
+          <span>
+            <svg class="nav-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8.5l3 3 7-7"/></svg>
+            133 遴选题专刷
+          </span>
+        </button>
+        <button class="nav-btn" data-route="pol-tf" data-subj="pol">
+          <span>
+            <svg class="nav-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8" cy="8" r="5.5"/><path d="M8 5v3.5M8 10.5v.5"/></svg>
+            90 墓碑词判断
+          </span>
+        </button>
+        <button class="nav-btn" data-route="pol-meetings" data-subj="pol">
+          <span>
+            <svg class="nav-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2.5 4h11M2.5 8h11M2.5 12h7"/></svg>
+            史纲 28 会议
+          </span>
+        </button>
+        <button class="nav-btn" data-route="pol-kb" data-subj="pol">
+          <span>
+            <svg class="nav-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 2.5h9.5v11H3zM6 2.5v11"/></svg>
+            一页纸双手册
+          </span>
+        </button>
+      </nav>
+
+      <div class="rail-foot">
+        <div id="sidebar-stats" style="line-height:1.4">今日 · 加载中</div>
+        <button class="btn btn-xs" style="width:100%" id="backup-btn">备份 / 导入进度</button>
+      </div>
+    </aside>
+
+    <!-- 右侧静心工作区 -->
+    <main class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="menu-toggle" id="menu-toggle" title="展开 / 收起左侧目录 (Ctrl+B)" aria-label="展开或收起左侧目录">
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="2" y="2.5" width="12" height="11" rx="1.5"/>
+              <path d="M6 2.5v11"/>
+            </svg>
+          </button>
+          <a class="top-brand" href="#" id="crumb-home" title="回到总览">
+            <img src="workbench/assets/seal-emblem.jpg" alt="">
+            <span>研墨</span>
+          </a>
+          <div class="top-divider"></div>
+          <nav class="top-nav" aria-label="主导航">
+            <button class="top-nav-btn active" data-route="desk">总览</button>
+            <button class="top-nav-btn" data-route="en-reading">阅读</button>
+            <button class="top-nav-btn" data-route="en-vocab">词卡</button>
+            <button class="top-nav-btn" data-route="en-essay">作文</button>
+            <button class="top-nav-btn" data-route="pol-practice">政治</button>
+            <button class="top-nav-btn" data-route="pro-recite">专业课</button>
+          </nav>
+          <span class="crumb-sub" id="crumb-sep"></span>
+          <div class="crumb-sub" id="crumb"></div>
+          <button class="btn btn-xs btn-pol" id="return-bar" style="display:none"></button>
+        </div>
+
+        <div class="topbar-right">
+          <button class="mini-timer-chip" id="mini-timer-btn" title="单击开始/暂停专注，双击打开侧栏">
+            <span id="mini-timer-clock">25:00</span>
+          </button>
+          <button class="btn btn-xs sync-btn" id="sync-btn" title="云同步与手机配对">
+            <span class="sync-dot" id="sync-dot"></span>
+            <span id="sync-text">云同步</span>
+          </button>
+          <button class="btn btn-xs mobile-only-btn" id="mobile-search-btn" title="全局搜索" aria-label="全局搜索">⌕</button>
+          <div class="search-wrap">
+            <span class="search-ico">⌕</span>
+            <input type="text" class="search-input" id="global-search" placeholder="检索 (Ctrl+K)">
+            <div class="search-results" id="search-results"></div>
+          </div>
+          <button class="btn btn-xs" id="theme-toggle" title="切换亮色/暗色">暗色</button>
+        </div>
+      </header>
+
+      <div class="viewport" id="viewport"></div>
+
+      <nav class="mobile-bottom-nav" id="mobile-bottom-nav" aria-label="移动端主导航">
+        <button class="mobile-nav-btn active" data-route="desk">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 7.5L8 2l6 5.5v6.5H10V9.5H6V14H2V7.5z"/></svg>
+          <span>总览</span>
+        </button>
+        <button class="mobile-nav-btn" data-route="en-reading">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 3.5h5v9H2zM9 3.5h5v9H9z"/></svg>
+          <span>阅读</span>
+        </button>
+        <button class="mobile-nav-btn" data-route="en-vocab">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2.5" y="2.5" width="11" height="11" rx="1.5"/><path d="M5.5 6.5h5M5.5 9.5h3.5"/></svg>
+          <span>词卡</span>
+        </button>
+        <button class="mobile-nav-btn" data-route="en-essay">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2.5 3h11v10h-11zM5 6.5h6M5 9.5h4"/></svg>
+          <span>作文</span>
+        </button>
+        <button class="mobile-nav-btn" data-route="pol-practice">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8.5l3 3 7-7"/></svg>
+          <span>政治</span>
+        </button>
+        <button class="mobile-nav-btn" data-route="pro-recite">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 2.5h10v11H3zM5.5 6h5M5.5 9h5"/></svg>
+          <span>专业课</span>
+        </button>
+      </nav>
+    </main>
+  </div>
+
+  <div class="mobile-search-sheet" id="mobile-search-sheet" hidden>
+    <div class="mobile-search-card">
+      <div style="display:flex;gap:8px;align-items:center">
+        <input type="search" class="search-input" id="mobile-search-input" style="flex:1;padding-left:10px;height:36px" placeholder="搜阅读 / 单词 / 政治 / 专业课...">
+        <button class="btn btn-sm" id="mobile-search-close">取消</button>
+      </div>
+      <div class="mobile-search-results" id="mobile-search-results"></div>
+    </div>
+  </div>
+
+  <div id="modal-root"></div>
+
+  <!-- 数据包（本地 file:// 直接读取；原版做题 HTML 与 SVG 未作修改） -->
+  <script src="workbench/js/data/en_archive_index.js"></script>
+  <script src="workbench/js/data/en_vocab_cards.js"></script>
+  <script src="workbench/js/data/politics_data.js"></script>
+  <script src="workbench/js/data/pro_knowledge.js"></script>
+  <script src="workbench/js/data/pro_exams.js"></script>
+
+  <!-- 核心引擎与模块 -->
+  <script src="workbench/js/core.js"></script>
+  <script src="workbench/js/qr.js"></script>
+  <script src="workbench/js/sync.js"></script>
+  <script src="workbench/js/mod_desk.js"></script>
+  <script src="workbench/js/mod_politics.js"></script>
+  <script src="workbench/js/mod_english.js"></script>
+  <script src="workbench/js/mod_pro.js"></script>
+  <script src="workbench/js/app.js"></script>
+</body>
+</html>

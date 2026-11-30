@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?><svg class="vocab-svg" xmlns="http://www.w3.org/2000/svg" version="1.1" width="1120" height="1645" viewBox="0 0 1120 1645">
+
+<defs>
+  <linearGradient id="e1t1g4d9w9_mintBg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#F2FFF8"/>
+    <stop offset="100%" stop-color="#DDF8EB"/>
+  </linearGradient>
+</defs>
+<rect x="0" y="0" width="1120" height="1645" fill="url(#e1t1g4d9w9_mintBg)"/><rect x="48" y="48" width="1040" height="1575.0" rx="34" fill="#B8DEC9" opacity="0.28"/><rect x="40" y="38" width="1040" height="1575.0" rx="34" fill="#FFFFFF"/><g id="e1t1g4d9w9_content"><text x="88.00" y="126.00" fill="#05683B" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="96.00" font-weight="800" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">associate</text>
+<rect x="575.65" y="76.00" width="166.00" height="58.00" rx="29.00" fill="#DDF6E8" stroke="none" stroke-width="0.00" opacity="1.000"/>
+<text x="658.65" y="115.00" fill="#05683B" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="27.00" font-weight="700" font-style="normal" text-anchor="middle" opacity="1.000" xml:space="preserve">词频 11</text>
+<text x="88.00" y="184.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="31.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">联系；与……有关；合伙人；伙伴；副的；联合的；同行；交往</text>
+<line x1="88.00" y1="232.00" x2="1032.00" y2="232.00" stroke="#16A765" stroke-width="1.60" opacity="1.000"/>
+<path d="M 102.00,269.20 C 89.04,257.68 81.84,264.88 95.52,274.96 C 100.56,278.56 102.72,278.56 104.88,279.28" fill="#087A46" stroke="none" stroke-width="0.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 104.16,278.56 C 110.64,264.16 121.44,258.40 119.28,270.64 C 117.84,278.56 111.36,282.88 104.88,281.44" fill="#087A46" stroke="none" stroke-width="0.00" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="104.16" y1="276.40" x2="104.16" y2="292.24" stroke="#087A46" stroke-width="2.16" opacity="1.000"/>
+<text x="160.00" y="290.00" fill="#087A46" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="35.00" font-weight="700" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">思维链路</text>
+<line x1="340.80" y1="280.00" x2="1032.00" y2="280.00" stroke="#16A765" stroke-width="1.80" opacity="1.000"/>
+<text x="88.00" y="334.00" fill="#087A46" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="700" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">构词：</text>
+<text x="173.28" y="334.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">as-（向、同……结合）＋soci（伙伴、社交）＋-ate（动作、</tspan></text>
+<text x="88.00" y="370.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">身份或性质的结尾）。</tspan></text>
+<text x="88.00" y="416.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">soci就是social，就是“社会的、社交的”。</text>
+<text x="88.00" y="464.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">人们相互交往，是社交；为了共同的事情走到一起、协作行动，是联合；</text>
+<text x="88.00" y="500.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">许多人这样相互联系、共同生活，就组成了社会。</text>
+<text x="88.00" y="548.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">所以，soci就是“社交、联合、社会”。</text>
+<text x="88.00" y="620.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">soci就是“社交、联合”，一起交往、一起办事的人，就是伙伴。</text>
+<text x="88.00" y="656.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">原来只是各自忙碌，后来为了同一件事联合起来，彼此便成为共同做事的伙伴。</text>
+<text x="88.00" y="692.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">所以，soci还表示“伙伴”。</text>
+<text x="88.00" y="738.00" fill="#087A46" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="700" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">推导：</text>
+<text x="173.28" y="738.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">as-是“向、同……结合”，soci是“伙伴、社交”，-ate接成动作、身份或性质，</tspan></text>
+<text x="88.00" y="774.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">连起来就是“结成伙伴，使彼此联系起来”。
+
+人与人不断来往，是交往；</tspan></text>
+<text x="88.00" y="810.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">伙伴或组织共同合作，是联合。一起交往、办事的人是伙伴；</tspan></text>
+<text x="88.00" y="846.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">处在这种合作关系中的，就是联合的。
+
+联系也会发生在脑海里。看见雨伞，</tspan></text>
+<text x="88.00" y="882.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">想起一次雨中出行，眼前事物唤起另一件相关的事，就是联想。</tspan></text>
+<text x="88.00" y="918.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">一个组织长期与某种活动相联系，人们提到组织就会想到这种活动，</tspan></text>
+<text x="88.00" y="954.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">可以说它与这种活动有关。
+
+副教授的职称比正教授低一级。</tspan></text>
+<text x="88.00" y="990.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">associate用在教授等职称前，表示这样的职级区别，就是副的。
+
+所以，</tspan></text>
+<text x="88.00" y="1026.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">associate就是“联想、交往、联合；联系、与……有关；伙伴；联合的、副的”。</tspan></text>
+<path d="M 88.00,1070.00 C 95.20,1066.40 105.28,1067.12 110.32,1072.88 L 110.32,1097.36 C 104.56,1091.60 95.20,1091.60 88.00,1095.92 Z" fill="#087A46" stroke="none" stroke-width="0.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 113.20,1072.88 C 118.96,1067.12 129.04,1066.40 136.24,1070.00 L 136.24,1095.92 C 129.04,1091.60 119.68,1091.60 113.20,1097.36 Z" fill="#087A46" stroke="none" stroke-width="0.00" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="168.00" y="1104.00" fill="#087A46" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="35.00" font-weight="700" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">已考词性词义</text>
+<line x1="427.20" y1="1094.00" x2="1032.00" y2="1094.00" stroke="#16A765" stroke-width="1.80" opacity="1.000"/>
+<circle cx="115.00" cy="1187.00" r="27.00" fill="#DDF6E8" stroke="none" stroke-width="0.00"/>
+<text x="115.00" y="1195.00" fill="#05683B" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="700" font-style="normal" text-anchor="middle" opacity="1.000" xml:space="preserve">1</text>
+<text x="166.00" y="1193.00" fill="#087A46" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="27.00" font-weight="700" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">v. 联系；与……有关</text>
+<rect x="900.00" y="1166.00" width="132.00" height="48.00" rx="24.00" fill="#087A46" stroke="none" stroke-width="0.00" opacity="1.000"/>
+<text x="966.00" y="1198.64" fill="#FFFFFF" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="22.00" font-weight="700" font-style="normal" text-anchor="middle" opacity="1.000" xml:space="preserve">考频 10</text>
+<text x="166.00" y="1232.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="22.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">Britain&#x27;s Labor Party, as its name implies, has long been </tspan><tspan fill="#087A46" font-weight="700">associated</tspan><tspan fill="#262B33" font-weight="400"> with</tspan></text>
+<text x="166.00" y="1263.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="22.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">trade unionism.</tspan></text>
+<text x="166.00" y="1296.00" fill="#778397" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="18.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">出处：2012 · 英语一 · 阅读理解 A Text 4 · 第 36–40 题</text>
+<line x1="88.00" y1="1322.00" x2="1032.00" y2="1322.00" stroke="#D3EEE0" stroke-width="1.20" opacity="1.000"/>
+<circle cx="115.00" cy="1363.00" r="27.00" fill="#DDF6E8" stroke="none" stroke-width="0.00"/>
+<text x="115.00" y="1371.00" fill="#05683B" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="700" font-style="normal" text-anchor="middle" opacity="1.000" xml:space="preserve">2</text>
+<text x="166.00" y="1369.00" fill="#087A46" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="27.00" font-weight="700" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">n. 合伙人；伙伴</text>
+<rect x="900.00" y="1342.00" width="132.00" height="48.00" rx="24.00" fill="#087A46" stroke="none" stroke-width="0.00" opacity="1.000"/>
+<text x="966.00" y="1374.64" fill="#FFFFFF" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="22.00" font-weight="700" font-style="normal" text-anchor="middle" opacity="1.000" xml:space="preserve">考频 1</text>
+<text x="166.00" y="1408.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="22.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">(49) This would be reasonable if it were not for the fact that scientists can</tspan></text>
+<text x="166.00" y="1439.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="22.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">easily arrange to cite themselves in their future publications, or get</tspan></text>
+<text x="166.00" y="1470.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="22.00" text-anchor="start" xml:space="preserve"><tspan fill="#087A46" font-weight="700">associates</tspan><tspan fill="#262B33" font-weight="400"> to do so for them in return for similar favours.</tspan></text>
+<text x="166.00" y="1503.00" fill="#778397" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="18.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">出处：2019 · 英语一 · 阅读理解 C · 第 48、49 题</text>
+<line x1="88.00" y1="1529.00" x2="1032.00" y2="1529.00" stroke="#D3EEE0" stroke-width="1.20" opacity="1.000"/>
+<text x="560.00" y="1579.00" fill="#778397" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="18.00" font-weight="400" font-style="normal" text-anchor="middle" opacity="1.000" xml:space="preserve">英语一｜类型一·词根型｜306/2376</text></g></svg>

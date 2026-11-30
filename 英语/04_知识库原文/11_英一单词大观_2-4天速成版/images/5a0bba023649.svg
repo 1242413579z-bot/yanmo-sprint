@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?><svg class="vocab-svg" xmlns="http://www.w3.org/2000/svg" version="1.1" width="1120" height="1317" viewBox="0 0 1120 1317">
+
+<defs>
+  <linearGradient id="e1t1g5d7w1_mintBg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#F2FFF8"/>
+    <stop offset="100%" stop-color="#DDF8EB"/>
+  </linearGradient>
+</defs>
+<rect x="0" y="0" width="1120" height="1317" fill="url(#e1t1g5d7w1_mintBg)"/><rect x="48" y="48" width="1040" height="1247.0" rx="34" fill="#B8DEC9" opacity="0.28"/><rect x="40" y="38" width="1040" height="1247.0" rx="34" fill="#FFFFFF"/><g id="e1t1g5d7w1_content"><text x="88.00" y="126.00" fill="#05683B" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="96.00" font-weight="800" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">undermine</text>
+<rect x="594.46" y="76.00" width="166.00" height="58.00" rx="29.00" fill="#DDF6E8" stroke="none" stroke-width="0.00" opacity="1.000"/>
+<text x="677.46" y="115.00" fill="#05683B" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="27.00" font-weight="700" font-style="normal" text-anchor="middle" opacity="1.000" xml:space="preserve">词频 7</text>
+<text x="88.00" y="184.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="31.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">削弱；损害；在...下面挖掘；挖...的墙脚；暗中破坏；</text>
+<text x="88.00" y="226.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="31.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">逐渐削弱</text>
+<line x1="88.00" y1="274.00" x2="1032.00" y2="274.00" stroke="#16A765" stroke-width="1.60" opacity="1.000"/>
+<path d="M 102.00,311.20 C 89.04,299.68 81.84,306.88 95.52,316.96 C 100.56,320.56 102.72,320.56 104.88,321.28" fill="#087A46" stroke="none" stroke-width="0.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 104.16,320.56 C 110.64,306.16 121.44,300.40 119.28,312.64 C 117.84,320.56 111.36,324.88 104.88,323.44" fill="#087A46" stroke="none" stroke-width="0.00" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="104.16" y1="318.40" x2="104.16" y2="334.24" stroke="#087A46" stroke-width="2.16" opacity="1.000"/>
+<text x="160.00" y="332.00" fill="#087A46" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="35.00" font-weight="700" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">思维链路</text>
+<line x1="340.80" y1="322.00" x2="1032.00" y2="322.00" stroke="#16A765" stroke-width="1.80" opacity="1.000"/>
+<text x="88.00" y="376.00" fill="#087A46" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="700" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">构词：</text>
+<text x="173.28" y="376.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">under（在下面）＋ mine（挖掘，接采矿）。</tspan></text>
+<text x="88.00" y="422.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">under就是我们小学学过的“在……下面”。所以，under-就是“在下方、在下面”。</text>
+<text x="88.00" y="494.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">under就是“在下面、在以下”。把数量也标在刻度上，数值没有达到某条线，</text>
+<text x="88.00" y="530.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">就还在这条线以下；例如还没到十个，就是少于十个。所以，under还表示“少于”。</text>
+<text x="88.00" y="602.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">mine就是我们小学学过的“矿、矿井”。地下有矿，人们开凿矿井，</text>
+<text x="88.00" y="638.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">把里面的矿石挖出来。向地下开挖，是挖掘；把可利用的矿物挖出、取走，</text>
+<text x="88.00" y="674.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">是开采。所以，mine-/miner-就是“矿、矿井；挖掘、开采”。</text>
+<text x="88.00" y="720.00" fill="#087A46" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="700" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">推导：</text>
+<text x="173.28" y="720.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">undermine就是under＋mine。under是在下面，</tspan></text>
+<text x="88.00" y="756.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">mine从熟词矿接到开采时的挖掘，合起来就是“从下面把支撑的部分挖走”。</tspan></text>
+<text x="88.00" y="792.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">例如把地基一点点挖空，上面的外观暂时还在，下面却已经不稳，</tspan></text>
+<text x="88.00" y="828.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">就是侵蚀……的基础。
+
+再把地基换成信任、权威或组织运行的条件：</tspan></text>
+<text x="88.00" y="864.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">不从正面冲撞，却在背后破坏支撑，是暗中破坏；支撑不断减少，</tspan></text>
+<text x="88.00" y="900.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">整体的力量随之下降，就是逐渐削弱。
+
+所以，undermine就是“暗中破坏、</tspan></text>
+<text x="88.00" y="936.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">逐渐削弱；侵蚀……的基础”。</tspan></text>
+<path d="M 88.00,980.00 C 95.20,976.40 105.28,977.12 110.32,982.88 L 110.32,1007.36 C 104.56,1001.60 95.20,1001.60 88.00,1005.92 Z" fill="#087A46" stroke="none" stroke-width="0.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 113.20,982.88 C 118.96,977.12 129.04,976.40 136.24,980.00 L 136.24,1005.92 C 129.04,1001.60 119.68,1001.60 113.20,1007.36 Z" fill="#087A46" stroke="none" stroke-width="0.00" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="168.00" y="1014.00" fill="#087A46" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="35.00" font-weight="700" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">已考词性词义</text>
+<line x1="427.20" y1="1004.00" x2="1032.00" y2="1004.00" stroke="#16A765" stroke-width="1.80" opacity="1.000"/>
+<circle cx="115.00" cy="1097.00" r="27.00" fill="#DDF6E8" stroke="none" stroke-width="0.00"/>
+<text x="115.00" y="1105.00" fill="#05683B" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="700" font-style="normal" text-anchor="middle" opacity="1.000" xml:space="preserve">1</text>
+<text x="166.00" y="1103.00" fill="#087A46" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="27.00" font-weight="700" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">v. 削弱；损害</text>
+<rect x="900.00" y="1076.00" width="132.00" height="48.00" rx="24.00" fill="#087A46" stroke="none" stroke-width="0.00" opacity="1.000"/>
+<text x="966.00" y="1108.64" fill="#FFFFFF" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="22.00" font-weight="700" font-style="normal" text-anchor="middle" opacity="1.000" xml:space="preserve">考频 7</text>
+<text x="166.00" y="1142.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="22.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">[ C ] </tspan><tspan fill="#087A46" font-weight="700">undermined</tspan><tspan fill="#262B33" font-weight="400"> the states&#x27; interests.</tspan></text>
+<text x="166.00" y="1175.00" fill="#778397" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="18.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">出处：2013 · 英语一 · 阅读理解 A Text 4 · 第 38 题 · 选项 C</text>
+<line x1="88.00" y1="1201.00" x2="1032.00" y2="1201.00" stroke="#D3EEE0" stroke-width="1.20" opacity="1.000"/>
+<text x="560.00" y="1251.00" fill="#778397" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="18.00" font-weight="400" font-style="normal" text-anchor="middle" opacity="1.000" xml:space="preserve">英语一｜类型一·词根型｜582/2376</text></g></svg>

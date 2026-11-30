@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?><svg class="vocab-svg" xmlns="http://www.w3.org/2000/svg" version="1.1" width="1120" height="931" viewBox="0 0 1120 931">
+
+<defs>
+  <linearGradient id="e1t2g4d2w24_mintBg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#F2FFF8"/>
+    <stop offset="100%" stop-color="#DDF8EB"/>
+  </linearGradient>
+</defs>
+<rect x="0" y="0" width="1120" height="931" fill="url(#e1t2g4d2w24_mintBg)"/><rect x="48" y="48" width="1040" height="861.0" rx="34" fill="#B8DEC9" opacity="0.28"/><rect x="40" y="38" width="1040" height="861.0" rx="34" fill="#FFFFFF"/><g id="e1t2g4d2w24_content"><text x="88.00" y="126.00" fill="#05683B" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="96.00" font-weight="800" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">ebb</text>
+<rect x="277.28" y="76.00" width="166.00" height="58.00" rx="29.00" fill="#DDF6E8" stroke="none" stroke-width="0.00" opacity="1.000"/>
+<text x="360.28" y="115.00" fill="#05683B" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="27.00" font-weight="700" font-style="normal" text-anchor="middle" opacity="1.000" xml:space="preserve">词频 1</text>
+<text x="88.00" y="184.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="31.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">衰退；减弱；退潮</text>
+<line x1="88.00" y1="232.00" x2="1032.00" y2="232.00" stroke="#16A765" stroke-width="1.60" opacity="1.000"/>
+<path d="M 102.00,269.20 C 89.04,257.68 81.84,264.88 95.52,274.96 C 100.56,278.56 102.72,278.56 104.88,279.28" fill="#087A46" stroke="none" stroke-width="0.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 104.16,278.56 C 110.64,264.16 121.44,258.40 119.28,270.64 C 117.84,278.56 111.36,282.88 104.88,281.44" fill="#087A46" stroke="none" stroke-width="0.00" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="104.16" y1="276.40" x2="104.16" y2="292.24" stroke="#087A46" stroke-width="2.16" opacity="1.000"/>
+<text x="160.00" y="290.00" fill="#087A46" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="35.00" font-weight="700" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">思维链路</text>
+<line x1="340.80" y1="280.00" x2="1032.00" y2="280.00" stroke="#16A765" stroke-width="1.80" opacity="1.000"/>
+<text x="88.00" y="334.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">ebb就是e＋b＋b，e就是evening“傍晚”，前一个b就是blue“蓝色的”，</text>
+<text x="88.00" y="370.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">后一个b就是black“黑色的”，连起来就是“傍晚，天空从蓝色渐渐变黑”。</text>
+<text x="88.00" y="442.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">天光一点点暗下去，没有一下子消失，而是逐渐变弱。人的体力、</text>
+<text x="88.00" y="478.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">信心也会这样渐渐减弱；原本强劲的发展势头慢慢低落，就是衰退。</text>
+<text x="88.00" y="550.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">所以，ebb就是“衰退、减弱”。</text>
+<path d="M 88.00,594.00 C 95.20,590.40 105.28,591.12 110.32,596.88 L 110.32,621.36 C 104.56,615.60 95.20,615.60 88.00,619.92 Z" fill="#087A46" stroke="none" stroke-width="0.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 113.20,596.88 C 118.96,591.12 129.04,590.40 136.24,594.00 L 136.24,619.92 C 129.04,615.60 119.68,615.60 113.20,621.36 Z" fill="#087A46" stroke="none" stroke-width="0.00" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="168.00" y="628.00" fill="#087A46" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="35.00" font-weight="700" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">已考词性词义</text>
+<line x1="427.20" y1="618.00" x2="1032.00" y2="618.00" stroke="#16A765" stroke-width="1.80" opacity="1.000"/>
+<circle cx="115.00" cy="711.00" r="27.00" fill="#DDF6E8" stroke="none" stroke-width="0.00"/>
+<text x="115.00" y="719.00" fill="#05683B" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="700" font-style="normal" text-anchor="middle" opacity="1.000" xml:space="preserve">1</text>
+<text x="166.00" y="717.00" fill="#087A46" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="27.00" font-weight="700" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">v. 衰退；减弱</text>
+<rect x="900.00" y="690.00" width="132.00" height="48.00" rx="24.00" fill="#087A46" stroke="none" stroke-width="0.00" opacity="1.000"/>
+<text x="966.00" y="722.64" fill="#FFFFFF" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="22.00" font-weight="700" font-style="normal" text-anchor="middle" opacity="1.000" xml:space="preserve">考频 1</text>
+<text x="166.00" y="756.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="22.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">But radio&#x27;s enriching serendipity is </tspan><tspan fill="#087A46" font-weight="700">ebbing</tspan><tspan fill="#262B33" font-weight="400">.</tspan></text>
+<text x="166.00" y="789.00" fill="#778397" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="18.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">出处：2026 · 英语一 · 阅读理解 A Text 3 · 第 31–35 题</text>
+<line x1="88.00" y1="815.00" x2="1032.00" y2="815.00" stroke="#D3EEE0" stroke-width="1.20" opacity="1.000"/>
+<text x="560.00" y="865.00" fill="#778397" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="18.00" font-weight="400" font-style="normal" text-anchor="middle" opacity="1.000" xml:space="preserve">英语一｜类型二·独立｜138/223</text></g></svg>

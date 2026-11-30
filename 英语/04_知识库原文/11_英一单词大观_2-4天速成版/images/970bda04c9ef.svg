@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?><svg class="vocab-svg" xmlns="http://www.w3.org/2000/svg" version="1.1" width="1120" height="1350" viewBox="0 0 1120 1350">
+
+<defs>
+  <linearGradient id="e1t1g6d8w7_mintBg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#F2FFF8"/>
+    <stop offset="100%" stop-color="#DDF8EB"/>
+  </linearGradient>
+</defs>
+<rect x="0" y="0" width="1120" height="1350" fill="url(#e1t1g6d8w7_mintBg)"/><rect x="48" y="48" width="1040" height="1280.0" rx="34" fill="#B8DEC9" opacity="0.28"/><rect x="40" y="38" width="1040" height="1280.0" rx="34" fill="#FFFFFF"/><g id="e1t1g6d8w7_content"><text x="88.00" y="126.00" fill="#05683B" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="96.00" font-weight="800" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">enroll</text>
+<rect x="390.18" y="76.00" width="166.00" height="58.00" rx="29.00" fill="#DDF6E8" stroke="none" stroke-width="0.00" opacity="1.000"/>
+<text x="473.18" y="115.00" fill="#05683B" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="27.00" font-weight="700" font-style="normal" text-anchor="middle" opacity="1.000" xml:space="preserve">词频 5</text>
+<text x="88.00" y="184.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="31.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">注册；入学；报名参加；登记加入；招收；(使)加入</text>
+<line x1="88.00" y1="232.00" x2="1032.00" y2="232.00" stroke="#16A765" stroke-width="1.60" opacity="1.000"/>
+<path d="M 102.00,269.20 C 89.04,257.68 81.84,264.88 95.52,274.96 C 100.56,278.56 102.72,278.56 104.88,279.28" fill="#087A46" stroke="none" stroke-width="0.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 104.16,278.56 C 110.64,264.16 121.44,258.40 119.28,270.64 C 117.84,278.56 111.36,282.88 104.88,281.44" fill="#087A46" stroke="none" stroke-width="0.00" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="104.16" y1="276.40" x2="104.16" y2="292.24" stroke="#087A46" stroke-width="2.16" opacity="1.000"/>
+<text x="160.00" y="290.00" fill="#087A46" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="35.00" font-weight="700" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">思维链路</text>
+<line x1="340.80" y1="280.00" x2="1032.00" y2="280.00" stroke="#16A765" stroke-width="1.80" opacity="1.000"/>
+<text x="88.00" y="334.00" fill="#087A46" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="700" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">构词：</text>
+<text x="173.28" y="334.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">en-（使进入）＋ roll（名单）。</tspan></text>
+<text x="88.00" y="380.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">rol就是我们小学学过的roll，就是“滚动、卷”。把一张纸绕着轴卷起来，</text>
+<text x="88.00" y="416.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">便成了卷轴；展开卷轴，就能阅读写在上面的文字。</text>
+<text x="88.00" y="464.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">卷轴上也可以逐一登记人员的名字。展开后按名字查找谁在其中，</text>
+<text x="88.00" y="500.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">这样的姓名记录就是名册。所以，rol-/roll-就是“滚动、卷；卷轴、名册”。</text>
+<text x="88.00" y="546.00" fill="#087A46" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="700" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">推导：</text>
+<text x="173.28" y="546.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">enroll就是en＋roll。en是使进入，roll取前面记过的名单，</tspan></text>
+<text x="88.00" y="582.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">合起来就是“让一个人的名字正式进入相应名单”。另一拼写enrol少写末尾一个l，</tspan></text>
+<text x="88.00" y="618.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">仍用这条记法。
+
+学校或机构接收新人，把他列入名单，是招收；把姓名、</tspan></text>
+<text x="88.00" y="654.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">资料正式记入册中，是登记。
+
+再看登记进的是哪一份名单：列入学校名单，</tspan></text>
+<text x="88.00" y="690.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">成为学生，是入学；列入军队名单，成为军人，是参军；</tspan></text>
+<text x="88.00" y="726.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">加入一个组织的成员名单，就是成为会员。
+
+所以，enroll就是“招收、登记；</tspan></text>
+<text x="88.00" y="762.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">入学、参军、成为会员”。</tspan></text>
+<path d="M 88.00,806.00 C 95.20,802.40 105.28,803.12 110.32,808.88 L 110.32,833.36 C 104.56,827.60 95.20,827.60 88.00,831.92 Z" fill="#087A46" stroke="none" stroke-width="0.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 113.20,808.88 C 118.96,803.12 129.04,802.40 136.24,806.00 L 136.24,831.92 C 129.04,827.60 119.68,827.60 113.20,833.36 Z" fill="#087A46" stroke="none" stroke-width="0.00" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="168.00" y="840.00" fill="#087A46" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="35.00" font-weight="700" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">已考词性词义</text>
+<line x1="427.20" y1="830.00" x2="1032.00" y2="830.00" stroke="#16A765" stroke-width="1.80" opacity="1.000"/>
+<circle cx="115.00" cy="923.00" r="27.00" fill="#DDF6E8" stroke="none" stroke-width="0.00"/>
+<text x="115.00" y="931.00" fill="#05683B" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="700" font-style="normal" text-anchor="middle" opacity="1.000" xml:space="preserve">1</text>
+<text x="166.00" y="929.00" fill="#087A46" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="27.00" font-weight="700" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">v. 注册；入学；报名参加</text>
+<rect x="900.00" y="902.00" width="132.00" height="48.00" rx="24.00" fill="#087A46" stroke="none" stroke-width="0.00" opacity="1.000"/>
+<text x="966.00" y="934.64" fill="#FFFFFF" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="22.00" font-weight="700" font-style="normal" text-anchor="middle" opacity="1.000" xml:space="preserve">考频 3</text>
+<text x="166.00" y="968.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="22.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">Write a notice of about 100 words, providing the newly-</tspan><tspan fill="#087A46" font-weight="700">enrolled</tspan><tspan fill="#262B33" font-weight="400"> international</tspan></text>
+<text x="166.00" y="999.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="22.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">students with relevant information about the library.</tspan></text>
+<text x="166.00" y="1032.00" fill="#778397" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="18.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">出处：2016 · 英语一 · 写作 A · 第 51 题</text>
+<line x1="88.00" y1="1058.00" x2="1032.00" y2="1058.00" stroke="#D3EEE0" stroke-width="1.20" opacity="1.000"/>
+<circle cx="115.00" cy="1099.00" r="27.00" fill="#DDF6E8" stroke="none" stroke-width="0.00"/>
+<text x="115.00" y="1107.00" fill="#05683B" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="700" font-style="normal" text-anchor="middle" opacity="1.000" xml:space="preserve">2</text>
+<text x="166.00" y="1105.00" fill="#087A46" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="27.00" font-weight="700" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">v. 登记加入；招收</text>
+<rect x="900.00" y="1078.00" width="132.00" height="48.00" rx="24.00" fill="#087A46" stroke="none" stroke-width="0.00" opacity="1.000"/>
+<text x="966.00" y="1110.64" fill="#FFFFFF" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="22.00" font-weight="700" font-style="normal" text-anchor="middle" opacity="1.000" xml:space="preserve">考频 2</text>
+<text x="166.00" y="1144.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="22.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">There is one step the TSA could take that would not require remodeling</tspan></text>
+<text x="166.00" y="1175.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="22.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">airports or rushing to hire: </tspan><tspan fill="#087A46" font-weight="700">Enroll</tspan><tspan fill="#262B33" font-weight="400"> more people in the PreCheck program.</tspan></text>
+<text x="166.00" y="1208.00" fill="#778397" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="18.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">出处：2017 · 英语一 · 阅读理解 A Text 1 · 第 21–25 题</text>
+<line x1="88.00" y1="1234.00" x2="1032.00" y2="1234.00" stroke="#D3EEE0" stroke-width="1.20" opacity="1.000"/>
+<text x="560.00" y="1284.00" fill="#778397" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="18.00" font-weight="400" font-style="normal" text-anchor="middle" opacity="1.000" xml:space="preserve">英语一｜类型一·词根型｜748/2376</text></g></svg>

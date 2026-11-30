@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?><svg class="vocab-svg" xmlns="http://www.w3.org/2000/svg" version="1.1" width="1120" height="842" viewBox="0 0 1120 842">
+
+<defs>
+  <linearGradient id="e1t3g2d1w15_mintBg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#F2FFF8"/>
+    <stop offset="100%" stop-color="#DDF8EB"/>
+  </linearGradient>
+</defs>
+<rect x="0" y="0" width="1120" height="842" fill="url(#e1t3g2d1w15_mintBg)"/><rect x="48" y="48" width="1040" height="772.0" rx="34" fill="#B8DEC9" opacity="0.28"/><rect x="40" y="38" width="1040" height="772.0" rx="34" fill="#FFFFFF"/><g id="e1t3g2d1w15_content"><text x="88.00" y="126.00" fill="#05683B" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="96.00" font-weight="800" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">fire</text>
+<rect x="306.85" y="76.00" width="166.00" height="58.00" rx="29.00" fill="#DDF6E8" stroke="none" stroke-width="0.00" opacity="1.000"/>
+<text x="389.85" y="115.00" fill="#05683B" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="27.00" font-weight="700" font-style="normal" text-anchor="middle" opacity="1.000" xml:space="preserve">词频 25</text>
+<text x="88.00" y="184.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="31.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">火、火灾；解雇；必定奏效的（sure-fire）；严厉的批评；</text>
+<text x="88.00" y="226.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="31.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">批评、抨击（under fire）；火(灾)</text>
+<line x1="88.00" y1="274.00" x2="1032.00" y2="274.00" stroke="#16A765" stroke-width="1.60" opacity="1.000"/>
+<path d="M 88.00,298.00 C 95.20,294.40 105.28,295.12 110.32,300.88 L 110.32,325.36 C 104.56,319.60 95.20,319.60 88.00,323.92 Z" fill="#087A46" stroke="none" stroke-width="0.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 113.20,300.88 C 118.96,295.12 129.04,294.40 136.24,298.00 L 136.24,323.92 C 129.04,319.60 119.68,319.60 113.20,325.36 Z" fill="#087A46" stroke="none" stroke-width="0.00" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="168.00" y="332.00" fill="#087A46" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="35.00" font-weight="700" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">已考词性词义</text>
+<line x1="427.20" y1="322.00" x2="1032.00" y2="322.00" stroke="#16A765" stroke-width="1.80" opacity="1.000"/>
+<circle cx="115.00" cy="415.00" r="27.00" fill="#DDF6E8" stroke="none" stroke-width="0.00"/>
+<text x="115.00" y="423.00" fill="#05683B" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="700" font-style="normal" text-anchor="middle" opacity="1.000" xml:space="preserve">1</text>
+<text x="166.00" y="421.00" fill="#087A46" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="27.00" font-weight="700" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">n. 火、火灾</text>
+<rect x="900.00" y="394.00" width="132.00" height="48.00" rx="24.00" fill="#087A46" stroke="none" stroke-width="0.00" opacity="1.000"/>
+<text x="966.00" y="426.64" fill="#FFFFFF" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="22.00" font-weight="700" font-style="normal" text-anchor="middle" opacity="1.000" xml:space="preserve">考频 22</text>
+<text x="166.00" y="460.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="22.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">Almost all of the interior detail is of cast iron or plaster; the use of wood</tspan></text>
+<text x="166.00" y="491.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="22.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">was minimized to insure </tspan><tspan fill="#087A46" font-weight="700">fire</tspan><tspan fill="#262B33" font-weight="400"> safety.</tspan></text>
+<text x="166.00" y="524.00" fill="#778397" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="18.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">出处：2018 · 英语一 · 阅读理解 B · 第 41–45 题 · 选项 F</text>
+<line x1="88.00" y1="550.00" x2="1032.00" y2="550.00" stroke="#D3EEE0" stroke-width="1.20" opacity="1.000"/>
+<circle cx="115.00" cy="591.00" r="27.00" fill="#DDF6E8" stroke="none" stroke-width="0.00"/>
+<text x="115.00" y="599.00" fill="#05683B" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="700" font-style="normal" text-anchor="middle" opacity="1.000" xml:space="preserve">2</text>
+<text x="166.00" y="597.00" fill="#087A46" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="27.00" font-weight="700" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">v. 解雇</text>
+<rect x="900.00" y="570.00" width="132.00" height="48.00" rx="24.00" fill="#087A46" stroke="none" stroke-width="0.00" opacity="1.000"/>
+<text x="966.00" y="602.64" fill="#FFFFFF" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="22.00" font-weight="700" font-style="normal" text-anchor="middle" opacity="1.000" xml:space="preserve">考频 3</text>
+<text x="166.00" y="636.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="22.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">The personal grievance provisions of New Zealand&#x27;s Employment Relations Act</tspan></text>
+<text x="166.00" y="667.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="22.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">2000 (ERA) prevent an employer from </tspan><tspan fill="#087A46" font-weight="700">firing</tspan><tspan fill="#262B33" font-weight="400"> an employee without good cause.</tspan></text>
+<text x="166.00" y="700.00" fill="#778397" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="18.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">出处：2022 · 英语一 · 阅读理解 A Text 4 · 第 36–40 题</text>
+<line x1="88.00" y1="726.00" x2="1032.00" y2="726.00" stroke="#D3EEE0" stroke-width="1.20" opacity="1.000"/>
+<text x="560.00" y="776.00" fill="#778397" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="18.00" font-weight="400" font-style="normal" text-anchor="middle" opacity="1.000" xml:space="preserve">英语一｜类型三·释义｜37/881</text></g></svg>

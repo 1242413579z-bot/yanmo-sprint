@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?><svg class="vocab-svg" xmlns="http://www.w3.org/2000/svg" version="1.1" width="1120" height="1534" viewBox="0 0 1120 1534">
+
+<defs>
+  <linearGradient id="e1t1g9d9w25_mintBg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#F2FFF8"/>
+    <stop offset="100%" stop-color="#DDF8EB"/>
+  </linearGradient>
+</defs>
+<rect x="0" y="0" width="1120" height="1534" fill="url(#e1t1g9d9w25_mintBg)"/><rect x="48" y="48" width="1040" height="1464.0" rx="34" fill="#B8DEC9" opacity="0.28"/><rect x="40" y="38" width="1040" height="1464.0" rx="34" fill="#FFFFFF"/><g id="e1t1g9d9w25_content"><text x="88.00" y="126.00" fill="#05683B" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="96.00" font-weight="800" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">compose</text>
+<rect x="511.14" y="76.00" width="166.00" height="58.00" rx="29.00" fill="#DDF6E8" stroke="none" stroke-width="0.00" opacity="1.000"/>
+<text x="594.14" y="115.00" fill="#05683B" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="27.00" font-weight="700" font-style="normal" text-anchor="middle" opacity="1.000" xml:space="preserve">词频 1</text>
+<text x="88.00" y="184.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="31.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">组成；创作；撰写；镇定的</text>
+<line x1="88.00" y1="232.00" x2="1032.00" y2="232.00" stroke="#16A765" stroke-width="1.60" opacity="1.000"/>
+<path d="M 102.00,269.20 C 89.04,257.68 81.84,264.88 95.52,274.96 C 100.56,278.56 102.72,278.56 104.88,279.28" fill="#087A46" stroke="none" stroke-width="0.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 104.16,278.56 C 110.64,264.16 121.44,258.40 119.28,270.64 C 117.84,278.56 111.36,282.88 104.88,281.44" fill="#087A46" stroke="none" stroke-width="0.00" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="104.16" y1="276.40" x2="104.16" y2="292.24" stroke="#087A46" stroke-width="2.16" opacity="1.000"/>
+<text x="160.00" y="290.00" fill="#087A46" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="35.00" font-weight="700" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">思维链路</text>
+<line x1="340.80" y1="280.00" x2="1032.00" y2="280.00" stroke="#16A765" stroke-width="1.80" opacity="1.000"/>
+<text x="88.00" y="334.00" fill="#087A46" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="700" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">构词：</text>
+<text x="173.28" y="334.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">com-（一起）＋pos（放置）＋e（词形结尾）。</tspan></text>
+<text x="88.00" y="380.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">pos就是我们小学学过的post。</text>
+<text x="88.00" y="452.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">方法一：贴到一个位置</text>
+<text x="88.00" y="500.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">post是张贴、发布。把一张图贴到公示栏或网页上，就是把它放置、</text>
+<text x="88.00" y="536.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">安放到一个明确的位置。</text>
+<text x="88.00" y="584.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">所以，pos/posit/post就是“放置、安放”。</text>
+<text x="88.00" y="656.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">方法二：立在地上的柱子</text>
+<text x="88.00" y="704.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">post也可以指柱子。把一根柱子立在地上，再固定好，就是把它放置、</text>
+<text x="88.00" y="740.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">安放在那里。</text>
+<text x="88.00" y="788.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">所以，pon-/pos-/posit-/post-就是“放、放置、安放”。</text>
+<text x="88.00" y="834.00" fill="#087A46" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="700" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">推导：</text>
+<text x="173.28" y="834.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">com-是“一起”，pos是“放置”，e是词形结尾，</tspan></text>
+<text x="88.00" y="870.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">连起来就是“把分开的部分放在一起，形成一个整体”。
+
+车架、车轮、</tspan></text>
+<text x="88.00" y="906.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">车把等部分合在一起，组成、构成一辆车；这辆车包含这些部分，</tspan></text>
+<text x="88.00" y="942.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">就是由这些部分组成。
+
+一首诗也由词句组成。诗人选好词语，安排句子，</tspan></text>
+<text x="88.00" y="978.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">让它们共同表达自己的想法，把零散词句组织成作品，就是创作。</tspan></text>
+<text x="88.00" y="1014.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">零散的部分可以整理在一起，慌乱的思绪也可以收拢。遇到事情先稳住情绪，</tspan></text>
+<text x="88.00" y="1050.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">不慌张、不失去分寸，这样的状态就是composed，镇定的。
+
+所以，</tspan></text>
+<text x="88.00" y="1086.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">compose就是“组成、构成；由……组成；创作（诗歌等）”，</tspan></text>
+<text x="88.00" y="1122.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">composed还表示“镇定的”。</tspan></text>
+<path d="M 88.00,1166.00 C 95.20,1162.40 105.28,1163.12 110.32,1168.88 L 110.32,1193.36 C 104.56,1187.60 95.20,1187.60 88.00,1191.92 Z" fill="#087A46" stroke="none" stroke-width="0.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 113.20,1168.88 C 118.96,1163.12 129.04,1162.40 136.24,1166.00 L 136.24,1191.92 C 129.04,1187.60 119.68,1187.60 113.20,1193.36 Z" fill="#087A46" stroke="none" stroke-width="0.00" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="168.00" y="1200.00" fill="#087A46" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="35.00" font-weight="700" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">已考词性词义</text>
+<line x1="427.20" y1="1190.00" x2="1032.00" y2="1190.00" stroke="#16A765" stroke-width="1.80" opacity="1.000"/>
+<circle cx="115.00" cy="1283.00" r="27.00" fill="#DDF6E8" stroke="none" stroke-width="0.00"/>
+<text x="115.00" y="1291.00" fill="#05683B" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="700" font-style="normal" text-anchor="middle" opacity="1.000" xml:space="preserve">1</text>
+<text x="166.00" y="1289.00" fill="#087A46" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="27.00" font-weight="700" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">v. 组成</text>
+<rect x="900.00" y="1262.00" width="132.00" height="48.00" rx="24.00" fill="#087A46" stroke="none" stroke-width="0.00" opacity="1.000"/>
+<text x="966.00" y="1294.64" fill="#FFFFFF" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="22.00" font-weight="700" font-style="normal" text-anchor="middle" opacity="1.000" xml:space="preserve">考频 1</text>
+<text x="166.00" y="1328.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="22.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">It was a musician who discovered the planet Uranus in the 18th century by</tspan></text>
+<text x="166.00" y="1359.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="22.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">making his own telescope with mirrors </tspan><tspan fill="#087A46" font-weight="700">composed</tspan><tspan fill="#262B33" font-weight="400"> of copper and tin.</tspan></text>
+<text x="166.00" y="1392.00" fill="#778397" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="18.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">出处：2025 · 英语一 · 阅读理解 C · 第 46 题</text>
+<line x1="88.00" y1="1418.00" x2="1032.00" y2="1418.00" stroke="#D3EEE0" stroke-width="1.20" opacity="1.000"/>
+<text x="560.00" y="1468.00" fill="#778397" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="18.00" font-weight="400" font-style="normal" text-anchor="middle" opacity="1.000" xml:space="preserve">英语一｜类型一·词根型｜1873/2376</text></g></svg>

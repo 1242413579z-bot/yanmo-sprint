@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?><svg class="vocab-svg" xmlns="http://www.w3.org/2000/svg" version="1.1" width="1120" height="1318" viewBox="0 0 1120 1318">
+
+<defs>
+  <linearGradient id="e1t1g9d9w35_mintBg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#F2FFF8"/>
+    <stop offset="100%" stop-color="#DDF8EB"/>
+  </linearGradient>
+</defs>
+<rect x="0" y="0" width="1120" height="1318" fill="url(#e1t1g9d9w35_mintBg)"/><rect x="48" y="48" width="1040" height="1248.0" rx="34" fill="#B8DEC9" opacity="0.28"/><rect x="40" y="38" width="1040" height="1248.0" rx="34" fill="#FFFFFF"/><g id="e1t1g9d9w35_content"><text x="88.00" y="126.00" fill="#05683B" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="96.00" font-weight="800" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">declare</text>
+<rect x="468.13" y="76.00" width="166.00" height="58.00" rx="29.00" fill="#DDF6E8" stroke="none" stroke-width="0.00" opacity="1.000"/>
+<text x="551.13" y="115.00" fill="#05683B" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="27.00" font-weight="700" font-style="normal" text-anchor="middle" opacity="1.000" xml:space="preserve">词频 1</text>
+<text x="88.00" y="184.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="31.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">宣布；声明；向海关申报；报关；宣布（比赛、活动）结束；</text>
+<text x="88.00" y="226.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="31.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">申报；正式填写（专业）；表明（态度、立场）；声称；</text>
+<text x="88.00" y="268.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="31.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">（法律上）宣告；判定</text>
+<line x1="88.00" y1="316.00" x2="1032.00" y2="316.00" stroke="#16A765" stroke-width="1.60" opacity="1.000"/>
+<path d="M 102.00,353.20 C 89.04,341.68 81.84,348.88 95.52,358.96 C 100.56,362.56 102.72,362.56 104.88,363.28" fill="#087A46" stroke="none" stroke-width="0.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 104.16,362.56 C 110.64,348.16 121.44,342.40 119.28,354.64 C 117.84,362.56 111.36,366.88 104.88,365.44" fill="#087A46" stroke="none" stroke-width="0.00" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="104.16" y1="360.40" x2="104.16" y2="376.24" stroke="#087A46" stroke-width="2.16" opacity="1.000"/>
+<text x="160.00" y="374.00" fill="#087A46" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="35.00" font-weight="700" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">思维链路</text>
+<line x1="340.80" y1="364.00" x2="1032.00" y2="364.00" stroke="#16A765" stroke-width="1.80" opacity="1.000"/>
+<text x="88.00" y="418.00" fill="#087A46" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="700" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">构词：</text>
+<text x="173.28" y="418.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">de-（充分）＋ clar（清晰）＋ e（拼写结尾）。</tspan></text>
+<text x="88.00" y="464.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">clar加上一个e就是clear。clear有清楚、清除的意思。</text>
+<text x="88.00" y="500.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">例如把一扇窗户上的污迹清除干净，使得外面的景物看得清，就是清晰；</text>
+<text x="88.00" y="536.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">擦干净之后，光线透进屋里，屋里不再昏暗，就是明亮。所以，</text>
+<text x="88.00" y="572.00" fill="#262B33" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">clar-就是“清晰的、明亮的”。</text>
+<text x="88.00" y="618.00" fill="#087A46" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="700" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">推导：</text>
+<text x="173.28" y="618.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">declare就是de＋clar＋e。de表示充分，clar是清晰，末尾e补全词形，</tspan></text>
+<text x="88.00" y="654.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">不另加意思，合起来就是“把内容充分说清，让别人明确知道”。</tspan></text>
+<text x="88.00" y="690.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">例如把比赛结果正式告诉大家，是宣布、宣告；把自己对一件事的立场讲清楚，</tspan></text>
+<text x="88.00" y="726.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">是声明。
+
+再看说话时的语气：十分肯定地说事情就是如此，是断言；</tspan></text>
+<text x="88.00" y="762.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">公开提出并坚持某个说法，是宣称。这里记说话人怎样表态，</tspan></text>
+<text x="88.00" y="798.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">不保证他说的内容已经得到证明。
+
+把自己的情况正式告诉负责的机构，</tspan></text>
+<text x="88.00" y="834.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">也是在清楚表明信息。按要求填写收入、财产，或在申请表中写明选择的专业，</tspan></text>
+<text x="88.00" y="870.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">就是申报、正式填报。
+
+所以，declare就是“宣布、宣告、声明；断言、宣称；</tspan></text>
+<text x="88.00" y="906.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">申报、正式填报”。</tspan></text>
+<path d="M 88.00,950.00 C 95.20,946.40 105.28,947.12 110.32,952.88 L 110.32,977.36 C 104.56,971.60 95.20,971.60 88.00,975.92 Z" fill="#087A46" stroke="none" stroke-width="0.00" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 113.20,952.88 C 118.96,947.12 129.04,946.40 136.24,950.00 L 136.24,975.92 C 129.04,971.60 119.68,971.60 113.20,977.36 Z" fill="#087A46" stroke="none" stroke-width="0.00" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="168.00" y="984.00" fill="#087A46" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="35.00" font-weight="700" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">已考词性词义</text>
+<line x1="427.20" y1="974.00" x2="1032.00" y2="974.00" stroke="#16A765" stroke-width="1.80" opacity="1.000"/>
+<circle cx="115.00" cy="1067.00" r="27.00" fill="#DDF6E8" stroke="none" stroke-width="0.00"/>
+<text x="115.00" y="1075.00" fill="#05683B" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="23.00" font-weight="700" font-style="normal" text-anchor="middle" opacity="1.000" xml:space="preserve">1</text>
+<text x="166.00" y="1073.00" fill="#087A46" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="27.00" font-weight="700" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">v. 宣布；声明</text>
+<rect x="900.00" y="1046.00" width="132.00" height="48.00" rx="24.00" fill="#087A46" stroke="none" stroke-width="0.00" opacity="1.000"/>
+<text x="966.00" y="1078.64" fill="#FFFFFF" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="22.00" font-weight="700" font-style="normal" text-anchor="middle" opacity="1.000" xml:space="preserve">考频 1</text>
+<text x="166.00" y="1112.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="22.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">The order also </tspan><tspan fill="#087A46" font-weight="700">declared</tspan><tspan fill="#262B33" font-weight="400"> that state and local governments couldn&#x27;t regulate</tspan></text>
+<text x="166.00" y="1143.00" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="22.00" text-anchor="start" xml:space="preserve"><tspan fill="#262B33" font-weight="400">broadband providers either.</tspan></text>
+<text x="166.00" y="1176.00" fill="#778397" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="18.00" font-weight="400" font-style="normal" text-anchor="start" opacity="1.000" xml:space="preserve">出处：2021 · 英语一 · 阅读理解 A Text 4 · 第 36–40 题</text>
+<line x1="88.00" y1="1202.00" x2="1032.00" y2="1202.00" stroke="#D3EEE0" stroke-width="1.20" opacity="1.000"/>
+<text x="560.00" y="1252.00" fill="#778397" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Source Han Sans SC, Arial, sans-serif" font-size="18.00" font-weight="400" font-style="normal" text-anchor="middle" opacity="1.000" xml:space="preserve">英语一｜类型一·词根型｜1910/2376</text></g></svg>
