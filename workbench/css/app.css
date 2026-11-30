@@ -618,3 +618,10 @@ html[data-theme="dark"] .essay-png-img { filter: brightness(0.92); }
   .mobile-nav-btn svg { width: 17px; height: 17px; }
   .mobile-nav-btn.active { color: var(--ink); font-weight: 600; background: var(--surface-2); }
 }
+
+.loading-spinner {
+  width: 26px; height: 26px; border-radius: 50%;
+  border: 2.5px solid var(--line-strong); border-top-color: var(--pro);
+  animation: yanmo-spin 0.75s linear infinite;
+}
+@keyframes yanmo-spin { to { transform: rotate(360deg); } }

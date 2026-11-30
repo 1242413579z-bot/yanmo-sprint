@@ -435,7 +435,17 @@
   }
 
   function getUnifiedVocabSummary() {
-    const map = getUnifiedVocabMap();
+    let map;
+    if (window.EN_VOCAB_CARDS?.fast?.rows?.length) {
+      map = getUnifiedVocabMap();
+    } else {
+      const cData = readCijianStore();
+      if (cData && cData.wordStatuses && Object.keys(cData.wordStatuses).length) {
+        map = cData.wordStatuses;
+      } else {
+        map = state.english.vocabSvgMastery || {};
+      }
+    }
     let known = 0, unknown = 0, fuzzy = 0;
     Object.values(map).forEach(v => {
       if (v === 'known') known++;
@@ -532,6 +542,53 @@
     saveState();
   }
 
+  const DATA_PACKS = {
+    en_vocab_cards: { src: 'workbench/js/data/en_vocab_cards.js', label: '英语词卡库 (170 KB)', ready: () => !!window.EN_VOCAB_CARDS },
+    politics_data:  { src: 'workbench/js/data/politics_data.js',  label: '政治一页纸题库 (240 KB)', ready: () => !!window.POLITICS_DATA },
+    pro_knowledge:  { src: 'workbench/js/data/pro_knowledge.js',  label: '笃学三科讲义 (1.1 MB)', ready: () => !!window.PRO_KB },
+    pro_exams:      { src: 'workbench/js/data/pro_exams.js',      label: '南师历年真题库 (1.4 MB)', ready: () => !!window.PRO_EXAMS }
+  };
+  const dataInFlight = new Map();
+
+  function loadDataPack(key) {
+    const pack = DATA_PACKS[key];
+    if (!pack) return Promise.resolve();
+    if (pack.ready()) return Promise.resolve();
+    if (dataInFlight.has(key)) return dataInFlight.get(key);
+
+    const p = new Promise((resolve, reject) => {
+      const s = document.createElement('script');
+      s.src = pack.src;
+      s.async = true;
+      s.onload = () => {
+        if (key === 'en_vocab_cards') reconcileVocabStores();
+        resolve();
+      };
+      s.onerror = () => {
+        dataInFlight.delete(key);
+        if (s.parentNode) s.parentNode.removeChild(s);
+        reject(new Error(`加载失败：${pack.label}`));
+      };
+      document.head.appendChild(s);
+    });
+    dataInFlight.set(key, p);
+    return p;
+  }
+
+  function getMissingData(keys) {
+    return (keys || []).filter(k => DATA_PACKS[k] && !DATA_PACKS[k].ready());
+  }
+
+  function hasAllDataLoaded() {
+    return getMissingData(Object.keys(DATA_PACKS)).length === 0;
+  }
+
+  function ensureData(keys) {
+    const missing = getMissingData(keys);
+    if (!missing.length) return Promise.resolve();
+    return Promise.all(missing.map(k => loadDataPack(k)));
+  }
+
   reconcileVocabStores();
 
   window.Core = {
@@ -539,6 +596,7 @@
     countWordsEn, countCharsZh, evaluateKeywords,
     setReturnPoint, clearReturnPoint, goReturnPoint, showModal,
     normVocabKey, getUnifiedVocabMap, getUnifiedVocabSummary,
-    setUnifiedVocabStatus, getCijianCursorInfo, ingestCijianSync, reconcileVocabStores
+    setUnifiedVocabStatus, getCijianCursorInfo, ingestCijianSync, reconcileVocabStores,
+    DATA_PACKS, getMissingData, hasAllDataLoaded, ensureData
   };
 })();

@@ -13,6 +13,17 @@
     'pro-exams': { title: '专业课 · 南师真题', top: 'pro-recite', render: (r, o) => window.ModPro.renderExams(r, o) }
   };
 
+  const ROUTE_DATA = {
+    'en-vocab': ['en_vocab_cards'],
+    'pol-practice': ['politics_data'],
+    'pol-tf': ['politics_data'],
+    'pol-meetings': ['politics_data'],
+    'pol-kb': ['politics_data'],
+    'pro-recite': ['pro_knowledge', 'pro_exams'],
+    'pro-exams': ['pro_knowledge', 'pro_exams']
+  };
+
+  let navSeq = 0;
   let timerInterval = null;
   let elapsedSecAccum = 0;
 
@@ -92,8 +103,58 @@
     const isStage = (rKey === 'en-reading' || rKey === 'en-vocab' || rKey === 'en-essay');
     vp.classList.toggle('stage-mode', isStage);
     vp.scrollTop = 0;
-    rDef.render(vp, opts);
-    refreshSidebarStats();
+
+    const mySeq = ++navSeq;
+    const need = ROUTE_DATA[rKey] || [];
+    const missing = window.Core.getMissingData ? window.Core.getMissingData(need) : [];
+
+    if (!missing.length) {
+      rDef.render(vp, opts);
+      refreshSidebarStats();
+      return;
+    }
+
+    const { escHtml, DATA_PACKS, ensureData } = window.Core;
+    const labels = missing.map(k => DATA_PACKS?.[k]?.label || k).join(' + ');
+    vp.innerHTML = `
+      <div class="container">
+        <div class="card" style="max-width:520px;margin:32px auto;text-align:center;padding:28px 20px">
+          <div class="loading-spinner" style="margin:0 auto 12px"></div>
+          <div style="font-weight:600;margin-bottom:6px">正在按需加载模块数据…</div>
+          <div style="font-size:12.5px;color:var(--muted)">${escHtml(labels)}</div>
+          <div id="load-slow-tip" style="display:none;margin-top:12px;font-size:12px;color:var(--warn)">
+            当前网络加载较慢（GitHub Pages 节点偶尔拥堵），可耐心等待或点击
+            <button class="btn btn-xs" id="retry-nav-btn">重新加载</button>
+          </div>
+        </div>
+      </div>`;
+
+    const slowTimer = setTimeout(() => {
+      const tip = document.getElementById('load-slow-tip');
+      const retry = document.getElementById('retry-nav-btn');
+      if (tip) tip.style.display = 'block';
+      if (retry) retry.onclick = () => navigate(rKey, opts);
+    }, 6000);
+
+    ensureData(need).then(() => {
+      clearTimeout(slowTimer);
+      if (mySeq !== navSeq) return;
+      rDef.render(vp, opts);
+      refreshSidebarStats();
+    }).catch((err) => {
+      clearTimeout(slowTimer);
+      if (mySeq !== navSeq) return;
+      vp.innerHTML = `
+        <div class="container">
+          <div class="card" style="max-width:520px;margin:32px auto;text-align:center;padding:28px 20px;border-color:var(--bad)">
+            <div style="font-weight:600;color:var(--bad);margin-bottom:6px">数据包加载失败</div>
+            <div style="font-size:12.5px;color:var(--muted);margin-bottom:14px">${escHtml(err?.message || '网络连接中断')}</div>
+            <button class="btn btn-sm btn-primary" id="retry-err-btn">点击重试</button>
+          </div>
+        </div>`;
+      const rb = document.getElementById('retry-err-btn');
+      if (rb) rb.onclick = () => navigate(rKey, opts);
+    });
   }
 
   function formatClock(sec) {
@@ -178,9 +239,9 @@
     const hits = [];
     const enIdx = window.EN_ARCHIVE_INDEX;
     const fastDeck = window.EN_VOCAB_CARDS?.fast;
-    const pol = window.POLITICS_DATA;
-    const kb = window.PRO_KB;
-    const exams = window.PRO_EXAMS;
+    const pol = window.POLITICS_DATA || {};
+    const kb = window.PRO_KB || {};
+    const exams = window.PRO_EXAMS || [];
 
     // 1. English Reading & Essay Archive
     if (enIdx) {
@@ -279,9 +340,13 @@
       });
     });
 
-    const { escHtml } = window.Core;
+    const { escHtml, hasAllDataLoaded, ensureData } = window.Core;
+    const missingNote = (!hasAllDataLoaded || hasAllDataLoaded()) ? '' : `
+      <div style="padding:8px 10px;border-top:1px solid var(--line);font-size:11.5px;color:var(--muted);display:flex;justify-content:space-between;align-items:center;gap:8px">
+        <span>部分重型词库/专业课题库按需加载中…</span>
+      </div>`;
     if (!hits.length) {
-      resBox.innerHTML = `<div style="padding:14px;text-align:center;color:var(--muted);font-size:12.5px">未找到“${escHtml(rawQuery)}”</div>`;
+      resBox.innerHTML = `<div style="padding:14px;text-align:center;color:var(--muted);font-size:12.5px">未找到“${escHtml(rawQuery)}”</div>${missingNote}`;
     } else {
       resBox.innerHTML = hits.slice(0, 18).map((h, i) => `
         <div class="search-item" data-sidx="${i}">
@@ -291,7 +356,7 @@
           </div>
           <div style="font-size:12px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${escHtml(h.sub)}</div>
         </div>
-      `).join('');
+      `).join('') + missingNote;
       resBox.querySelectorAll('[data-sidx]').forEach(el => {
         el.onclick = () => {
           const item = hits[Number(el.dataset.sidx)];
@@ -300,6 +365,17 @@
           if (item.go) item.go();
         };
       });
+    }
+    if (hasAllDataLoaded && !hasAllDataLoaded()) {
+      ensureData(['en_vocab_cards', 'politics_data', 'pro_knowledge', 'pro_exams']).then(() => {
+        if (resBox.classList.contains('open') && rawQuery) {
+          const curDesktop = document.getElementById('global-search')?.value;
+          const curMobile = document.getElementById('mobile-search-input')?.value;
+          if (curDesktop === rawQuery || curMobile === rawQuery) {
+            renderSearchHitsInto(rawQuery, resBox, onChosen);
+          }
+        }
+      }).catch(() => {});
     }
     resBox.classList.add('open');
   }
@@ -431,6 +507,17 @@
 
     navigate(window.Core.state.route || 'desk');
     if (window.CloudSync) window.CloudSync.init();
+
+    // Preload small vocab index (169 KB) silently after desk paint so card counts & cijian sync stay exact
+    setTimeout(() => {
+      if (window.Core.ensureData) {
+        window.Core.ensureData(['en_vocab_cards']).then(() => {
+          if (window.Core.state.route === 'desk' && window.ModDesk) {
+            window.ModDesk.render(document.getElementById('viewport'));
+          }
+        }).catch(() => {});
+      }
+    }, 900);
 
     if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
       navigator.serviceWorker.register('sw.js').catch(() => {});

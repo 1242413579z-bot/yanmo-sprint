@@ -4,9 +4,12 @@
     const { state, saveState, escHtml, todayStr } = window.Core;
     const enIdx = window.EN_ARCHIVE_INDEX;
     const vocabData = window.EN_VOCAB_CARDS;
-    const proExams = window.PRO_EXAMS || [];
-    const proKb = window.PRO_KB || { chapters: [] };
-    const totalProSections = (proKb.chapters || []).reduce((acc, ch) => acc + ((ch.sections && ch.sections.length) || 0), 0);
+    const proExams = window.PRO_EXAMS;
+    const proKb = window.PRO_KB;
+    const totalProSections = (proKb && proKb.chapters)
+      ? proKb.chapters.reduce((acc, ch) => acc + ((ch.sections && ch.sections.length) || 0), 0)
+      : 188;
+    const totalProPapers = Array.isArray(proExams) ? proExams.length : 50;
 
     if (!state.desk) state.desk = { selectedEnYear: '2014' };
     const selYear = state.desk.selectedEnYear || '2014';
@@ -110,7 +113,7 @@
               </button>
               <button class="link-row" data-go="pro-exams">
                 <span>南师历年与 26 真题串联</span>
-                <span class="link-row-meta">${proExams.length} 卷 / 已刷 ${proExamDone} 题</span>
+                <span class="link-row-meta">${totalProPapers} 卷 / 已刷 ${proExamDone} 题</span>
               </button>
             </div>
           </section>
