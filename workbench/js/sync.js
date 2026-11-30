@@ -118,7 +118,7 @@
     const mergedDesk = JSON.parse(JSON.stringify(lDesk));
     mergedDesk.politics ||= { answers: {}, wrongIds: [], favIds: [], radarOn: true, tfStats: {}, meetingMastery: {} };
     mergedDesk.english ||= {};
-    mergedDesk.pro ||= { termMastery: {}, termDrafts: {}, secMastery: {}, secDrafts: {}, examDrafts: {}, writingDrafts: {} };
+    mergedDesk.pro ||= { termMastery: {}, termDrafts: {}, secMastery: {}, secDrafts: {}, examDrafts: {}, writingDrafts: {}, opsProgress: {} };
     mergedDesk.dailyLog ||= {};
 
     // DailyLog: max per metric
@@ -190,6 +190,13 @@
         done: !!(lv.done || rv?.done),
         text: (remoteNewer && rv?.text) ? rv.text : (lv.text || rv?.text || '')
       };
+    }
+    mergedDesk.pro.opsProgress ||= {};
+    for (const [k, rv] of Object.entries(rPro.opsProgress || {})) {
+      const lv = mergedDesk.pro.opsProgress[k];
+      if (!lv || (Number(rv?.updatedAt) || 0) > (Number(lv?.updatedAt) || 0)) {
+        mergedDesk.pro.opsProgress[k] = rv;
+      }
     }
 
     // Cijian state merge

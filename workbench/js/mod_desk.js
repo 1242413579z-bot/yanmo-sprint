@@ -27,6 +27,7 @@
     const polDone = Object.keys(state.politics.answers || {}).length;
     const proSecDone = Object.values(state.pro.secMastery || {}).filter(v => v === 'ok').length;
     const proExamDone = Object.values(state.pro.examDrafts || {}).filter(v => v && v.done).length;
+    const proOpsDone = Object.keys(state.pro.opsProgress || {}).length;
 
     root.innerHTML = `
       <div class="container">
@@ -114,6 +115,10 @@
               <button class="link-row" data-go="pro-exams">
                 <span>南师历年与 26 真题串联</span>
                 <span class="link-row-meta">${totalProPapers} 卷 / 已刷 ${proExamDone} 题</span>
+              </button>
+              <button class="link-row" data-go="pro-ops">
+                <span>802 操作与古汉专项（繁简 / 字词 / 语法 / 六书）</span>
+                <span class="link-row-meta">9 大专项 · 已刷 ${proOpsDone} 题</span>
               </button>
             </div>
           </section>

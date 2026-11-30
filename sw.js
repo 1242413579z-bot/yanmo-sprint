@@ -1,5 +1,5 @@
 /* 研墨 · 考研冲刺工作台 PWA 离线缓存服务（轻量外壳 + 按需增量缓存 + 超时防卡死） */
-const CACHE_NAME = 'yanmo-sprint-v3';
+const CACHE_NAME = 'yanmo-sprint-v4';
 const CORE_SHELL = [
   './',
   './index.html',
@@ -14,6 +14,7 @@ const CORE_SHELL = [
   './workbench/js/mod_politics.js',
   './workbench/js/mod_english.js',
   './workbench/js/mod_pro.js',
+  './workbench/js/mod_ops.js',
   './workbench/js/app.js'
 ];
 

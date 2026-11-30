@@ -64,7 +64,8 @@
       secMastery: {},    // secId -> 'ok' | 'fuzzy'
       secDrafts: {},     // secId -> last typed text
       examDrafts: {},    // qId -> { text, savedAt, done }
-      writingDrafts: {}  // topicId -> { text, updatedAt }
+      writingDrafts: {}, // topicId -> { text, updatedAt }
+      opsProgress: {}    // opsQid -> { choice, correct, updatedAt }
     }
   };
 
@@ -546,7 +547,8 @@
     en_vocab_cards: { src: 'workbench/js/data/en_vocab_cards.js', label: '英语词卡库 (170 KB)', ready: () => !!window.EN_VOCAB_CARDS },
     politics_data:  { src: 'workbench/js/data/politics_data.js',  label: '政治一页纸题库 (240 KB)', ready: () => !!window.POLITICS_DATA },
     pro_knowledge:  { src: 'workbench/js/data/pro_knowledge.js',  label: '笃学三科讲义 (1.1 MB)', ready: () => !!window.PRO_KB },
-    pro_exams:      { src: 'workbench/js/data/pro_exams.js',      label: '南师历年真题库 (1.4 MB)', ready: () => !!window.PRO_EXAMS }
+    pro_exams:      { src: 'workbench/js/data/pro_exams.js',      label: '南师历年真题库 (1.4 MB)', ready: () => !!window.PRO_EXAMS },
+    pro_ops_data:   { src: 'workbench/js/data/pro_ops_data.js',   label: '802 操作与古汉专项题库 (164 KB)', ready: () => !!window.PRO_OPS_DATA }
   };
   const dataInFlight = new Map();
 

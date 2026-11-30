@@ -78,6 +78,7 @@
           <button class="btn btn-xs ${recExamOnly ? 'btn-pro' : ''}" id="rec-exam-btn">含真题考点</button>
           <button class="btn btn-xs ${recMaskOn ? 'btn-pro' : ''}" id="rec-mask-btn">${recMaskOn ? '✓ 遮罩词' : '显示词'}</button>
           <button class="btn btn-xs" id="rec-go-exams">切换真题串联 →</button>
+          <button class="btn btn-xs btn-pro" id="rec-go-ops">802 操作练习 →</button>
           <div style="margin-left:auto;display:flex;gap:4px">
             <button class="btn btn-xs ${recFocus === 'split' ? 'btn-pro' : ''}" data-rfocus="split">并排</button>
             <button class="btn btn-xs ${recFocus === 'read' ? 'btn-pro' : ''}" data-rfocus="read">仅看讲义</button>
@@ -172,6 +173,7 @@
     root.querySelector('#rec-exam-btn').onclick = () => { recExamOnly = !recExamOnly; renderRecite(root); };
     root.querySelector('#rec-mask-btn').onclick = () => { recMaskOn = !recMaskOn; renderRecite(root); };
     root.querySelector('#rec-go-exams').onclick = () => window.App.navigate('pro-exams', { clearReturn: true });
+    root.querySelector('#rec-go-ops').onclick = () => window.App.navigate('pro-ops', { clearReturn: true });
     root.querySelectorAll('[data-rsec]').forEach(b => {
       b.onclick = () => { recSecId = b.dataset.rsec; renderRecite(root); };
     });
@@ -265,7 +267,8 @@
             <option value="all" ${examQType === 'all' ? 'selected' : ''}>全卷题型</option>
             ${['名词解释', '简答论述', '分析操作', '标点翻译', '字词解释', '选择填空', '专业写作'].map(qt => `<option value="${qt}" ${examQType === qt ? 'selected' : ''}>${qt}</option>`).join('')}
           </select>
-          <button class="btn btn-xs" style="margin-left:auto" id="ex-go-recite">进入笃学三科默写 →</button>
+          <button class="btn btn-xs btn-pro" style="margin-left:auto" id="ex-go-ops">802 操作练习 →</button>
+          <button class="btn btn-xs" id="ex-go-recite">进入笃学三科默写 →</button>
         </div>
 
         ${curQ ? `
@@ -344,6 +347,7 @@
     root.querySelector('#ex-paper').onchange = (e) => { examPaperId = e.target.value; examActiveQId = null; renderExams(root); };
     root.querySelector('#ex-qtype').onchange = (e) => { examQType = e.target.value; examActiveQId = null; renderExams(root); };
     root.querySelector('#ex-go-recite').onclick = () => window.App.navigate('pro-recite', { clearReturn: true });
+    root.querySelector('#ex-go-ops').onclick = () => window.App.navigate('pro-ops', { clearReturn: true });
     root.querySelectorAll('[data-pick-exq]').forEach(b => {
       b.onclick = () => { examActiveQId = b.dataset.pickExq; renderExams(root); };
     });

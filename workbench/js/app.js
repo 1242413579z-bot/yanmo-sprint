@@ -10,7 +10,8 @@
     'pol-meetings': { title: '政治 · 史纲28会议', top: 'pol-practice', render: (r) => window.ModPolitics.renderMeetings(r) },
     'pol-kb': { title: '政治 · 一页纸手册', top: 'pol-practice', render: (r) => window.ModPolitics.renderKB(r) },
     'pro-recite': { title: '专业课 · 笃学默写', top: 'pro-recite', render: (r, o) => window.ModPro.renderRecite(r, o) },
-    'pro-exams': { title: '专业课 · 南师真题', top: 'pro-recite', render: (r, o) => window.ModPro.renderExams(r, o) }
+    'pro-exams': { title: '专业课 · 南师真题', top: 'pro-recite', render: (r, o) => window.ModPro.renderExams(r, o) },
+    'pro-ops': { title: '专业课 · 802操作专项', top: 'pro-recite', render: (r, o) => window.ModOps.render(r, o) }
   };
 
   const ROUTE_DATA = {
@@ -20,7 +21,8 @@
     'pol-meetings': ['politics_data'],
     'pol-kb': ['politics_data'],
     'pro-recite': ['pro_knowledge', 'pro_exams'],
-    'pro-exams': ['pro_knowledge', 'pro_exams']
+    'pro-exams': ['pro_knowledge', 'pro_exams'],
+    'pro-ops': ['pro_ops_data', 'pro_knowledge']
   };
 
   let navSeq = 0;
@@ -340,6 +342,27 @@
       });
     });
 
+    const opsData = window.PRO_OPS_DATA;
+    if (opsData) {
+      const opsGroups = [
+        ['trad', '繁简转换'], ['words', '文选字词/常识'], ['grammar', '文言语法句式'], ['liushu', '六书造字判断']
+      ];
+      opsGroups.forEach(([mk, mLabel]) => {
+        (opsData[mk] || []).forEach(oq => {
+          if (hits.length >= 22) return;
+          const hay = ((oq.target || '') + ' ' + (oq.passage || '') + ' ' + oq.prompt + ' ' + (oq.source || '')).toLowerCase();
+          if (hay.includes(q)) {
+            hits.push({
+              subj: `802专项·${mLabel}`, pill: 'pill-pro',
+              title: oq.target || oq.subTopic || mLabel,
+              sub: oq.prompt.slice(0, 66).replace(/\n/g, ' '),
+              go: () => navigate('pro-ops', { mod: mk, qid: oq.id, clearReturn: true })
+            });
+          }
+        });
+      });
+    }
+
     const { escHtml, hasAllDataLoaded, ensureData } = window.Core;
     const missingNote = (!hasAllDataLoaded || hasAllDataLoaded()) ? '' : `
       <div style="padding:8px 10px;border-top:1px solid var(--line);font-size:11.5px;color:var(--muted);display:flex;justify-content:space-between;align-items:center;gap:8px">
@@ -367,7 +390,7 @@
       });
     }
     if (hasAllDataLoaded && !hasAllDataLoaded()) {
-      ensureData(['en_vocab_cards', 'politics_data', 'pro_knowledge', 'pro_exams']).then(() => {
+      ensureData(['en_vocab_cards', 'politics_data', 'pro_knowledge', 'pro_exams', 'pro_ops_data']).then(() => {
         if (resBox.classList.contains('open') && rawQuery) {
           const curDesktop = document.getElementById('global-search')?.value;
           const curMobile = document.getElementById('mobile-search-input')?.value;
